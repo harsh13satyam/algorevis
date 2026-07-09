@@ -75,3 +75,11 @@ Now we will turn on the visual part of the website!
 6. Hold `Ctrl` on your keyboard and click that link, or copy and paste it into your web browser.
 
 🎉 **You are done! The website should now be loaded on your screen!** 🎉
+
+---
+
+## 👨‍💻 Author / Credits
+**AlgoRevis** was proudly created and developed entirely by **Harsh** ([@harsh13satyam](https://github.com/harsh13satyam)). 
+
+*If you found this project helpful or use it yourself, feel free to give it a ⭐ on GitHub!*
+
